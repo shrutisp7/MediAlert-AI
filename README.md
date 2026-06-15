@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # medialert_ai
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# MediAlert-AI
+AI-powered medicine reminder, refill alert and expiry tracking system built with Flutter.
+>>>>>>> 78899141ac479833cc36c752a60fe9e1d53bb053
